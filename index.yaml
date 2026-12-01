@@ -322,7 +322,7 @@ entries:
       appType: Application
     apiVersion: v2
     appVersion: 7.6.1-57476a7
-    created: "2026-11-30T16:13:21.797483277Z"
+    created: "2026-12-01T05:17:32.980437089Z"
     dependencies:
     - condition: anc-ovn.enabled
       name: anc-ovn
@@ -350,7 +350,7 @@ entries:
       version: 1.0.0
     description: An Umbrella Helm chart representing the Atlas Network Controller
       (ANC) application
-    digest: 96ec3f497741381ce80b31aa9c7b6b121593ebfd33487499288f89d505356966
+    digest: fcfaeb8f795a7d1ee3da315fe9b49bb5366ea8f420bac655966ae616b6d47788
     keywords:
     - anc-ovn
     - anc-mysql
@@ -363,7 +363,7 @@ entries:
     name: anc
     type: application
     urls:
-    - https://github.com/nutanix/helm-releases/releases/download/flow-controller-7.6.2-c2e7effe1b634890ebe7213de392fb1598ecac31-helm/anc-1.0.0-57476a7.tgz
+    - https://github.com/nutanix/helm-releases/releases/download/flow-controller-7.6.2-cc3dd18b7000f3190d7eb97b333a6416918d1617-repush-anc-prod/anc-1.0.0-57476a7.tgz
     version: 1.0.0-57476a7
   - annotations:
       appType: Application
@@ -13498,4 +13498,4 @@ entries:
     urls:
     - https://github.com/nutanix/helm-releases/releases/download/NCM_1.5_Release_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-11-30T16:13:21.794270661Z"
+generated: "2026-12-01T05:17:32.976996799Z"
