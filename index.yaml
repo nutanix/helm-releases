@@ -8820,6 +8820,16 @@ entries:
     - https://github.com/nutanix/helm-releases/releases/download/cn-rwx-charts-1.1.0/nutanix-core-files-cluster-operator-1.1.0.tgz
     version: 1.1.0
   - apiVersion: v2
+    appVersion: 1.0.2
+    created: "2026-12-02T15:05:31.136892496Z"
+    description: A Helm chart for deploying the CN Files operator
+    digest: d68c655cb2c4c89d9124c54722209cccb274062245830db1f70925ff9c2429f9
+    name: nutanix-core-files-cluster-operator
+    type: application
+    urls:
+    - https://github.com/nutanix/helm-releases/releases/download/cn-rwx-charts-1.0.2/nutanix-core-files-cluster-operator-1.0.2.tgz
+    version: 1.0.2
+  - apiVersion: v2
     appVersion: 1.0.1
     created: "2026-07-23T09:58:36.343444031Z"
     description: A Helm chart for deploying the CN Files operator
@@ -13498,4 +13508,4 @@ entries:
     urls:
     - https://github.com/nutanix/helm-releases/releases/download/NCM_1.5_Release_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-01T05:17:32.976996799Z"
+generated: "2026-12-02T15:05:31.12211952Z"
