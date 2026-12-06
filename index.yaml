@@ -8918,6 +8918,23 @@ entries:
   - annotations:
       appType: Application
     apiVersion: v2
+    created: "2026-12-06T05:58:59.426730467Z"
+    dependencies:
+    - condition: nutanix-infrastructure-manager.enabled
+      name: nutanix-infrastructure-manager
+      repository: https://artifactory.corp.p10y.ntnxdpro.com/artifactory/canaveral-helm
+      version: 7.6.1
+    description: An Umbrella Helm chart representing the NIM Application
+    digest: 31435a882a1b87a9b82a4174cd61eeac0b4538fb319512f0d8031237d93c784e
+    keywords:
+    - nutanix-infrastructure-manager
+    name: nutanix-core-pc-nim-umbrella
+    urls:
+    - https://github.com/nutanix/helm-releases/releases/download/nutanix-core-pc-nim-umbrella-7.6.1-61ba0bad85ae3212a6300e5861b1087ab36440b51bd6edca56c3b1a002803106/nutanix-core-pc-nim-umbrella-7.6.1.tgz
+    version: 7.6.1
+  - annotations:
+      appType: Application
+    apiVersion: v2
     created: "2026-07-21T09:14:58.456995381Z"
     dependencies:
     - condition: nutanix-infrastructure-manager.enabled
@@ -13559,4 +13576,4 @@ entries:
     urls:
     - https://github.com/nutanix/helm-releases/releases/download/NCM_1.5_Release_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-04T22:12:08.582558863Z"
+generated: "2026-12-06T05:58:59.425272583Z"
