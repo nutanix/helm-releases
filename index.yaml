@@ -1157,15 +1157,15 @@ entries:
       appType: Service
     apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-12-02T17:55:44.581991021Z"
+    created: "2026-12-07T21:42:31.679322535Z"
     description: A Helm chart for Kubernetes
-    digest: 74002e03463df6f1469f2f54cd2f46b0d696394ff522ba4efeaffd849eece30a
+    digest: 8175e5343e8b2d47ca299c463d8885db268e4042df723eb86f0767b09cb9894a
     maintainers:
     - name: Nutanix Hyperflex Team
     name: cisco-device-connector
     type: application
     urls:
-    - https://github.com/nutanix/helm-releases/releases/download/cisco-oem-7.5.0/cisco-device-connector-7.5.0.tgz
+    - https://github.com/nutanix/helm-releases/releases/download/cisco-oem-device-connector-7.5.0/cisco-device-connector-7.5.0.tgz
     version: 7.5.0
   - annotations:
       appType: Service
@@ -13576,4 +13576,4 @@ entries:
     urls:
     - https://github.com/nutanix/helm-releases/releases/download/NCM_1.5_Release_Charts/zookeeper-0.0.6.tgz
     version: 0.0.6
-generated: "2026-12-06T05:58:59.425272583Z"
+generated: "2026-12-07T21:42:31.677473627Z"
